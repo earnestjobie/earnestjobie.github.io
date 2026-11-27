@@ -150,6 +150,9 @@ section{padding:64px 0;}
 .cert .cert-mark{font-family:'IBM Plex Mono',monospace;font-weight:700;color:var(--brass);font-size:13px;flex-shrink:0;padding-top:2px;}
 .cert h4{font-size:15.5px;font-weight:600;margin-bottom:4px;}
 .cert p{font-size:13.5px;color:var(--ink-soft);}
+.cert h4 a{color:var(--steel);text-decoration:none;border-bottom:1px solid var(--steel);}
+.cert h4 a:hover{color:var(--brass);border-color:var(--brass);}
+.img-cap a{color:inherit;}
 
 /* ===== FOOTER / CONTACT ===== */
 footer{
@@ -197,6 +200,7 @@ footer{
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
       <a href="#certs">Certifications</a>
+      <a href="#files">Files</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -215,15 +219,14 @@ footer{
         </div>
         <div class="tb-meta">
           <div class="row"><span>Location</span><span>Wiesbaden, DE</span></div>
-          <div class="row"><span>Current Role</span><span>Research Assistant, Fraunhofer IWM</span></div>
+          <div class="row"><span>Latest Role</span><span>Research Assistant, Fraunhofer IWM</span></div>
           <div class="row"><span>Core Tools</span><span>SolidWorks / Abaqus / Python</span></div>
-          <div class="row"><span>Status</span><span>Open to opportunities</span></div>
+          <div class="row"><span>Status</span><span>Available from 1 Dec 2026</span></div>
         </div>
       </div>
       <div class="tb-bottom">
         <div class="tb-contact">
           <a href="mailto:jobieearnest@gmail.com">jobieearnest@gmail.com</a>
-          <a href="tel:+49017631489537">+49 017631489537</a>
           <a href="https://linkedin.com/in/jobieearnest" target="_blank" rel="noopener">linkedin.com/in/jobieearnest</a>
         </div>
         <a href="#contact" class="cta-btn">Get in touch &rarr;</a>
@@ -232,7 +235,7 @@ footer{
 
     <div class="tolerance-strip reveal">
       <div class="tol-item">
-        <div class="val">800+</div>
+        <div class="val">1,000+</div>
         <div class="tol">&plusmn; structured</div>
         <div class="lbl">Experiments Run</div>
       </div>
@@ -264,7 +267,7 @@ footer{
     <div class="intro-grid reveal">
       <div>
         <p class="lede">Hi, I'm Jobie. I like engineering that has to actually work &mdash; not just look right on a drawing.</p>
-        <p>I'm a mechanical engineer based in Wiesbaden, Germany, currently a Research Assistant at Fraunhofer IWM, where I run structured materials and process characterisation experiments across six concurrent research projects &mdash; combining ANSYS and Abaqus FEA with real experimental validation.</p>
+        <p>I'm a mechanical engineer based in Wiesbaden, Germany, until September 2026 a Research Assistant at Fraunhofer IWM, where I ran structured materials and process characterisation experiments across six concurrent research projects &mdash; combining ANSYS and Abaqus FEA with real experimental validation.</p>
         <p>My background spans three connected domains: precision mechanical design and manufacturing (CAD through CNC), semiconductor cleanroom fabrication (photolithography, etching, ion beam sputtering), and soft robotics / materials-driven system design (silicone moulding, electromechanical integration).</p>
       </div>
       <div>
@@ -324,6 +327,24 @@ footer{
 
     <div class="project reveal">
       <div class="project-head">
+        <h3>Liquid-Cooled Piston Unit (LCP-000, Rev C)</h3>
+        <span class="meta">Personal design project &middot; 2026</span>
+      </div>
+      <div class="project-body">
+        <p>A water-cooled cylinder body that guides a reciprocating rod at high speed. Friction heats the bore and water in &Oslash;1 mm channels carries the heat away. Designed as a four-part CAD assembly (cooled body, cooling jacket, piston rod, EPDM gasket, about 126&nbsp;g) plus bought-in items, with fits (H7/g6), threads (M20&times;1.5 6H/6g), materials and a bill of materials, so it could later be manufactured. Design is complete at Rev C. An Ansys CFD study is defined (hand estimates: about 24&nbsp;mL/min, Re about 500, about 16&nbsp;W at 10&nbsp;K, below 0.1&nbsp;bar) but <strong>has not been run yet</strong>, so no simulation results are claimed.</p>
+        <div class="project-imgs two">
+          <div class="img-frame"><img src="assets/lcp-exploded.jpg" alt="Exploded view of the liquid-cooled piston unit: gasket, jacket and body, rod below" loading="lazy"></div>
+          <div class="img-frame"><img src="assets/lcp-assembled.jpg" alt="Assembled liquid-cooled piston unit" loading="lazy"></div>
+        </div>
+        <div class="img-cap"><span>FIG. 04 &mdash; Exploded view (left), assembled unit (right)</span><span class="dimline">Rev C &middot; 4 modelled parts</span></div>
+        <div class="img-frame" style="margin-top:14px;"><video src="downloads/LCP-000_assembly_animation.mp4" controls muted loop playsinline preload="metadata" style="width:100%;display:block;"></video></div>
+        <div class="img-cap"><span>FIG. 05 &mdash; Assembly animation</span><span class="dimline"><a href="#files">STEP, BOM &amp; data pack &darr;</a></span></div>
+        <div class="tags-row"><span>CAD Assembly</span><span>BOM &amp; Fits</span><span>Thermal Design</span><span>Ansys CFD (planned)</span></div>
+      </div>
+    </div>
+
+    <div class="project reveal">
+      <div class="project-head">
         <h3>Precision MEMS &amp; Microfluidic Fabrication</h3>
         <span class="meta">Neptune Lab, University of Freiburg &middot; 2023&ndash;2024</span>
       </div>
@@ -373,6 +394,23 @@ footer{
     </div>
   </section>
 
+  <!-- FILES -->
+  <section id="files">
+    <div class="sec-head">
+      <span class="num">04</span>
+      <h2>Files</h2>
+      <span class="sub">// downloads &amp; source data</span>
+    </div>
+    <div class="cert-list reveal">
+      <div class="cert"><span class="cert-mark">[PDF]</span><div><h4><a href="downloads/Jobie_Earnest_Design_Portfolio.pdf">Design Portfolio (6 pages)</a></h4><p>L-bracket (CAD, drawing, FEA), liquid-cooled piston unit, and the soft actuator poster in one document.</p></div></div>
+      <div class="cert"><span class="cert-mark">[PDF]</span><div><h4><a href="downloads/LCP-000_BOM_and_Engineering_Data_Pack.pdf">Liquid-Cooled Piston Unit: BOM &amp; Engineering Data Pack</a></h4><p>Bill of materials, masses, fits and tolerances, and the planned CFD study definition.</p></div></div>
+      <div class="cert"><span class="cert-mark">[STEP]</span><div><h4><a href="downloads/LCP-000_assembly_revC.step">LCP-000 assembly, Rev C (STEP)</a></h4><p>Neutral CAD file of the full assembly, openable in any CAD system.</p></div></div>
+      <div class="cert"><span class="cert-mark">[MP4]</span><div><h4><a href="downloads/LCP-000_assembly_animation.mp4">LCP-000 assembly animation</a></h4><p>Short animation of the unit being assembled.</p></div></div>
+      <div class="cert"><span class="cert-mark">[PDF]</span><div><h4><a href="downloads/Bracket_Drawing.pdf">Precision bracket: dimensioned manufacturing drawing</a></h4><p>2D drawing with dimensions and tolerances for the Onshape-designed bracket.</p></div></div>
+      <div class="cert"><span class="cert-mark">[PDF]</span><div><h4><a href="downloads/livMatS_actuator_poster_MasterLab2024.pdf">livMatS soft actuator research poster (MasterLab 2024)</a></h4><p>First-author poster on the bistable electromagnetic soft actuator.</p></div></div>
+    </div>
+  </section>
+
 </div>
 
 <!-- FOOTER -->
@@ -381,11 +419,10 @@ footer{
     <div class="footer-grid">
       <div>
         <h3>Let's talk.</h3>
-        <p>Open to mechanical engineering, materials science, and product development roles across Germany. Available immediately.</p>
+        <p>Open to mechanical engineering, materials science, and product development roles across Germany. Available from 1 December 2026.</p>
       </div>
       <div class="footer-links">
         <a href="mailto:jobieearnest@gmail.com">jobieearnest@gmail.com</a>
-        <a href="tel:+49017631489537">+49 017631489537</a>
         <a href="https://linkedin.com/in/jobieearnest" target="_blank" rel="noopener">LinkedIn &rarr;</a>
       </div>
     </div>
